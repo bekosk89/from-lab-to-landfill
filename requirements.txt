@@ -1,0 +1,4 @@
+-r requirements-demo.txt
+scikit-learn>=1.4,<1.8
+matplotlib>=3.8
+joblib>=1.3
