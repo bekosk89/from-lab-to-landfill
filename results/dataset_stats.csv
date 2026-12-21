@@ -1,0 +1,4 @@
+dataset,megapixels,border_texture,brightness,colourfulness,sharpness,images,classes,imbalance_max_min
+garbage12,0.05,5.16,185.9,40.08,403.74,4187,5,4.2
+realwaste,0.27,12.12,155.56,22.65,966.28,3503,5,2.3
+trashnet,0.2,3.22,168.24,22.09,312.06,2387,4,2.4
